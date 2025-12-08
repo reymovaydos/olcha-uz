@@ -1,0 +1,57 @@
+$whiteColor: #fff;
+$blackColor: #000;
+$redColor: red;
+$fontFamily: "Montserrat";
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: $redColor;
+    font-family: "Montserrat";
+    width: 100%;
+    padding: 20px;
+    .navbar-left{
+        ul{
+            display: flex;
+        }
+        ul a{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 170px;
+            height: 50px;
+            background-color: $blackColor;
+            color: $redColor;
+            border-radius: 20px;
+        }
+        ul a:hover{
+            cursor: pointer;
+        }
+        .karta{
+            background-color: $whiteColor;
+        }
+        .karta:hover{
+            background-color: transparent;
+            color: $whiteColor;
+            border: 1px solid $whiteColor;
+        }
+        .sayt{
+            background-color: transparent;
+            color: $whiteColor;
+            ::before{
+                color: $whiteColor;
+            }
+            ::after{
+                color: gray;
+            }
+        }
+        .skidka{
+            background-color: transparent;
+            border: 1px solid $whiteColor;
+            color: $whiteColor;
+            :hover{
+                color: $redColor;
+            }
+        }
+    }
+}

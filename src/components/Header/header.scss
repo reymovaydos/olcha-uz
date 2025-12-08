@@ -1,0 +1,91 @@
+$whiteColor: #fff;
+$blackColor: #000;
+$redColor: red;
+$fontFamily: "Montserrat";
+:root {
+    --bg: #ffffff;
+    --text: #000000;
+  }
+  
+  .dark {
+    --bg: #121212;
+    --text: #ffffff;
+  }
+  
+  body {
+    background: var(--bg);
+    color: var(--text);
+    transition: 0.25s;
+  }
+.header{
+    margin-top: 30px;
+    .header-container{
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        .olcha-logo{
+            color: $redColor;
+            font-family: $fontFamily;
+        }
+        .menu{
+            width: 30px;
+            height: 30px;
+            position: relative;
+            span{
+                position: absolute;
+                height: 2px;
+                width: 100%;
+                background-color: $blackColor;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                transition: .3s ease;
+                cursor: pointer;
+            }
+        }
+        .menu span:nth-child(1){
+            top: 25%;
+        }
+        .menu span:nth-child(3){
+            top: 75%;
+        }
+        input{
+            font-size: 20px;
+            border: none;
+            border-radius: 20px;
+            padding: 20px;
+            width: 50%;
+            background-color: rgb(174, 171, 171);
+        }
+            p{
+                font-family: $fontFamily;
+            }
+            i{
+                font-size: 20px;
+                width: 40px;
+                height: 10px;
+                background-color: $redColor;
+            }
+            .search{
+                color: $whiteColor;
+                cursor: pointer;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-radius: 20px;
+                width: 80px;
+                height: 50px;
+                background-color: $redColor;
+            }   
+    }
+    .theme-btn {
+        color: $blackColor;
+        position: fixed;
+        top: 15px;
+        right: 15px;
+        background: transparent;
+        border: none;
+        font-size: 28px;
+        cursor: pointer;
+      }
+}
